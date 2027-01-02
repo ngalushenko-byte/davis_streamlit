@@ -1,20 +1,23 @@
-# Віртуальне середовище
+# Virtual environment
 .venv/
 venv/
 
-# Кеш Python
+# Python cache
 __pycache__/
 *.py[cod]
 
-# Файли середовища
+# Environment files
 .env
 
-# Налаштування редакторів
+# Editor settings
 .vscode/
 
-# Системні файли
+# System files
 .DS_Store
 Thumbs.db
 
-# Кеш тестування
+# Test cache
 .pytest_cache/
+
+# Git diagnostic logs
+gcm-diagnose.log
